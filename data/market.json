@@ -11,62 +11,62 @@
   },
   "institutions": {
     "foreign": -2.67118057,
-    "trust": 49.00788486,
+    "trust": 49.14085686,
     "dealer": -56.94560937,
-    "total": -10.60890508
+    "total": -10.47593308
   },
   "margin": {
-    "balance": 4340.52438,
-    "change": 29.878569999999854,
-    "changePct": 0.6931344238648978
+    "balance": 4341.79602,
+    "change": 1.271639999999934,
+    "changePct": 0.029296921032383048
   },
   "indices": [
     {
       "name": "S&P 500",
       "code": "SPX",
-      "close": 7404.2,
-      "pointChange": 59.470000000000255,
-      "change": 0.8096962039448728,
+      "close": 7416.71,
+      "pointChange": 12.510000000000218,
+      "change": 0.16895815888279922,
       "note": "美國大盤風險偏好"
     },
     {
       "name": "NASDAQ",
       "code": "IXIC",
-      "close": 24800.05,
-      "pointChange": 320.84000000000015,
-      "change": 1.3106632117621448,
+      "close": 24722.408,
+      "pointChange": -77.64199999999983,
+      "change": -0.3130719494517141,
       "note": "科技與 AI 風險偏好"
     },
     {
       "name": "Dow Jones",
       "code": "DJI",
-      "close": 50935.33,
-      "pointChange": 111.59999999999854,
-      "change": 0.21958246669419684,
+      "close": 51330.91,
+      "pointChange": 395.58000000000175,
+      "change": 0.776631858476232,
       "note": "大型價值與景氣股"
     },
     {
       "name": "SOX 費半",
       "code": "SOX",
-      "close": 9883.19,
-      "pointChange": 444.4800000000014,
-      "change": 4.7091180892304285,
+      "close": 9715.531,
+      "pointChange": -167.65899999999965,
+      "change": -1.696405715158766,
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-02T11:43:48.849Z",
+  "fetchedAt": "2026-12-02T17:46:37.179Z",
   "sources": {
     "institutions": {
-      "dataDate": "2026/12/02",
-      "fetchedAt": "2026-12-02T11:43:48.313Z"
+      "dataDate": "2026/12/03",
+      "fetchedAt": "2026-12-02T17:46:36.599Z"
     },
     "margin": {
-      "dataDate": "2026/12/01",
-      "fetchedAt": "2026-12-02T05:57:09.478Z"
+      "dataDate": "2026/12/02",
+      "fetchedAt": "2026-12-02T17:46:36.932Z"
     },
     "us": {
-      "dataDate": "2026/12/01",
-      "fetchedAt": "2026-12-02T05:57:09.725Z"
+      "dataDate": "2026/12/02",
+      "fetchedAt": "2026-12-02T17:46:37.179Z"
     },
     "market": {
       "dataDate": "2026/12/02",
