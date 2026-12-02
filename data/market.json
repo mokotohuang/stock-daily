@@ -1,19 +1,19 @@
 {
-  "date": "2026/12/01",
+  "date": "2026/12/02",
   "market": {
-    "close": 41540.04,
-    "change": 420.49,
-    "changePct": 1.02,
-    "turnover": 9418.19220774,
-    "advances": 676,
-    "declines": 323,
+    "close": 41252.01,
+    "change": -288.03,
+    "changePct": -0.69,
+    "turnover": 9267.84371431,
+    "advances": 207,
+    "declines": 819,
     "limitDown": 0
   },
   "institutions": {
-    "foreign": 17.60685646,
-    "trust": 245.83825888,
-    "dealer": 1.9973165,
-    "total": 265.44243184
+    "foreign": -2.67118057,
+    "trust": 49.00788486,
+    "dealer": -56.94560937,
+    "total": -10.60890508
   },
   "margin": {
     "balance": 4340.52438,
@@ -54,11 +54,11 @@
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-02T05:57:09.725Z",
+  "fetchedAt": "2026-12-02T09:29:35.498Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/02",
-      "fetchedAt": "2026-12-02T05:57:09.123Z"
+      "fetchedAt": "2026-12-02T09:29:35.090Z"
     },
     "margin": {
       "dataDate": "2026/12/01",
@@ -69,8 +69,8 @@
       "fetchedAt": "2026-12-02T05:57:09.725Z"
     },
     "market": {
-      "dataDate": "2026/12/01",
-      "fetchedAt": "2026-12-01T11:07:43.200Z"
+      "dataDate": "2026/12/02",
+      "fetchedAt": "2026-12-02T09:29:34.918Z"
     }
   }
 }
