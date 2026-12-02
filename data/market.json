@@ -54,11 +54,11 @@
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-02T09:29:35.498Z",
+  "fetchedAt": "2026-12-02T11:43:48.849Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/02",
-      "fetchedAt": "2026-12-02T09:29:35.090Z"
+      "fetchedAt": "2026-12-02T11:43:48.313Z"
     },
     "margin": {
       "dataDate": "2026/12/01",
@@ -70,7 +70,7 @@
     },
     "market": {
       "dataDate": "2026/12/02",
-      "fetchedAt": "2026-12-02T09:29:34.918Z"
+      "fetchedAt": "2026-12-02T11:43:48.155Z"
     }
   }
 }
