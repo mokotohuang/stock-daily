@@ -10,15 +10,15 @@
     "limitDown": 1
   },
   "institutions": {
-    "foreign": 363.20693475,
-    "trust": 90.96323391,
+    "foreign": 343.76843475,
+    "trust": 92.32284681,
     "dealer": 72.30148792,
-    "total": 526.47165658
+    "total": 508.39276948
   },
   "margin": {
-    "balance": 4341.79602,
-    "change": 1.271639999999934,
-    "changePct": 0.029296921032383048
+    "balance": 4378.91916,
+    "change": 37.12338,
+    "changePct": 0.8550236326407779
   },
   "indices": [
     {
@@ -54,15 +54,15 @@
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-03T10:25:15.359Z",
+  "fetchedAt": "2026-12-03T13:53:41.916Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/03",
-      "fetchedAt": "2026-12-03T10:25:14.892Z"
+      "fetchedAt": "2026-12-03T13:53:41.710Z"
     },
     "margin": {
-      "dataDate": "2026/12/02",
-      "fetchedAt": "2026-12-02T17:46:36.932Z"
+      "dataDate": "2026/12/03",
+      "fetchedAt": "2026-12-03T13:53:41.854Z"
     },
     "us": {
       "dataDate": "2026/12/02",
@@ -70,7 +70,7 @@
     },
     "market": {
       "dataDate": "2026/12/03",
-      "fetchedAt": "2026-12-03T10:25:14.457Z"
+      "fetchedAt": "2026-12-03T13:53:41.563Z"
     }
   }
 }
