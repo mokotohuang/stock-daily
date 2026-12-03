@@ -24,53 +24,53 @@
     {
       "name": "S&P 500",
       "code": "SPX",
-      "close": 7416.71,
-      "pointChange": 12.510000000000218,
-      "change": 0.16895815888279922,
+      "close": 7369.18,
+      "pointChange": -32.07999999999993,
+      "change": -0.4334397116166697,
       "note": "美國大盤風險偏好"
     },
     {
       "name": "NASDAQ",
       "code": "IXIC",
-      "close": 24722.408,
-      "pointChange": -77.64199999999983,
-      "change": -0.3130719494517141,
+      "close": 24660.455,
+      "pointChange": -28.554999999996653,
+      "change": -0.11565874856868161,
       "note": "科技與 AI 風險偏好"
     },
     {
       "name": "Dow Jones",
       "code": "DJI",
-      "close": 51330.91,
-      "pointChange": 395.58000000000175,
-      "change": 0.776631858476232,
+      "close": 50948.02,
+      "pointChange": -309.3000000000029,
+      "change": -0.6034260082267331,
       "note": "大型價值與景氣股"
     },
     {
       "name": "SOX 費半",
       "code": "SOX",
-      "close": 9715.531,
-      "pointChange": -167.65899999999965,
-      "change": -1.696405715158766,
+      "close": 9879.066,
+      "pointChange": 252.26600000000144,
+      "change": 2.62045539535465,
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-03T13:53:41.916Z",
+  "fetchedAt": "2026-12-03T15:47:37.284Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/03",
-      "fetchedAt": "2026-12-03T13:53:41.710Z"
+      "fetchedAt": "2026-12-03T15:47:37.143Z"
     },
     "margin": {
       "dataDate": "2026/12/03",
-      "fetchedAt": "2026-12-03T13:53:41.854Z"
+      "fetchedAt": "2026-12-03T15:47:37.221Z"
     },
     "us": {
-      "dataDate": "2026/12/02",
-      "fetchedAt": "2026-12-02T17:46:37.179Z"
+      "dataDate": "2026/12/03",
+      "fetchedAt": "2026-12-03T15:47:37.284Z"
     },
     "market": {
       "dataDate": "2026/12/03",
-      "fetchedAt": "2026-12-03T13:53:41.563Z"
+      "fetchedAt": "2026-12-03T15:47:37.064Z"
     }
   }
 }
