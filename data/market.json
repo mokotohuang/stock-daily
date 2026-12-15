@@ -4,7 +4,7 @@
     "close": 36102.06,
     "change": -926.11,
     "changePct": -2.5,
-    "turnover": 5421.9942853,
+    "turnover": 5476.53181172,
     "advances": 199,
     "declines": 797,
     "limitDown": 3
@@ -54,11 +54,11 @@
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-15T08:57:26.717Z",
+  "fetchedAt": "2026-12-15T10:44:07.954Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/15",
-      "fetchedAt": "2026-12-15T08:57:26.204Z"
+      "fetchedAt": "2026-12-15T10:44:07.484Z"
     },
     "margin": {
       "dataDate": "2026/12/14",
@@ -70,7 +70,7 @@
     },
     "market": {
       "dataDate": "2026/12/15",
-      "fetchedAt": "2026-12-15T08:57:26.000Z"
+      "fetchedAt": "2026-12-15T10:44:07.292Z"
     }
   }
 }
