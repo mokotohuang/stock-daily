@@ -1,13 +1,13 @@
 {
-  "date": "2026/12/15",
+  "date": "2026/12/16",
   "market": {
-    "close": 36102.06,
-    "change": -926.11,
-    "changePct": -2.5,
-    "turnover": 5476.53181172,
-    "advances": 199,
-    "declines": 797,
-    "limitDown": 3
+    "close": 36866.52,
+    "change": 764.46,
+    "changePct": 2.12,
+    "turnover": 7501.6133026,
+    "advances": 715,
+    "declines": 281,
+    "limitDown": 0
   },
   "institutions": {
     "foreign": -89.76774451,
@@ -54,11 +54,11 @@
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-16T05:15:46.653Z",
+  "fetchedAt": "2026-12-16T06:27:10.858Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/16",
-      "fetchedAt": "2026-12-16T05:15:45.917Z"
+      "fetchedAt": "2026-12-16T06:27:10.386Z"
     },
     "margin": {
       "dataDate": "2026/12/15",
@@ -69,8 +69,8 @@
       "fetchedAt": "2026-12-15T16:11:11.744Z"
     },
     "market": {
-      "dataDate": "2026/12/15",
-      "fetchedAt": "2026-12-15T10:44:07.292Z"
+      "dataDate": "2026/12/16",
+      "fetchedAt": "2026-12-16T06:27:10.165Z"
     }
   }
 }
