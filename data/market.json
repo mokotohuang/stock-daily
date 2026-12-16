@@ -4,16 +4,16 @@
     "close": 36866.52,
     "change": 764.46,
     "changePct": 2.12,
-    "turnover": 7501.6133026,
+    "turnover": 7783.24162444,
     "advances": 715,
     "declines": 281,
     "limitDown": 0
   },
   "institutions": {
-    "foreign": -89.76774451,
-    "trust": -198.70215438,
-    "dealer": 5.33154576,
-    "total": -283.13835313
+    "foreign": 0.55664051,
+    "trust": 9.24596675,
+    "dealer": 33.74744213,
+    "total": 43.55004939
   },
   "margin": {
     "balance": 4180.46497,
@@ -54,11 +54,11 @@
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-16T06:27:10.858Z",
+  "fetchedAt": "2026-12-16T09:56:33.196Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/16",
-      "fetchedAt": "2026-12-16T06:27:10.386Z"
+      "fetchedAt": "2026-12-16T09:56:32.854Z"
     },
     "margin": {
       "dataDate": "2026/12/15",
@@ -70,7 +70,7 @@
     },
     "market": {
       "dataDate": "2026/12/16",
-      "fetchedAt": "2026-12-16T06:27:10.165Z"
+      "fetchedAt": "2026-12-16T09:56:32.711Z"
     }
   }
 }
