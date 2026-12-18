@@ -1,76 +1,76 @@
 {
-  "date": "2026/12/17",
+  "date": "2026/12/18",
   "market": {
-    "close": 38267.23,
-    "change": 1400.71,
-    "changePct": 3.8,
-    "turnover": 6937.72193242,
-    "advances": 841,
-    "declines": 189,
+    "close": 38437.38,
+    "change": 170.15,
+    "changePct": 0.44,
+    "turnover": 9782.01090892,
+    "advances": 600,
+    "declines": 411,
     "limitDown": 2
   },
   "institutions": {
-    "foreign": -96.22156445,
-    "trust": 195.12394699,
-    "dealer": 56.94245811,
-    "total": 155.84484065
+    "foreign": 207.70858207,
+    "trust": -10.82472535,
+    "dealer": 17.81352428,
+    "total": 214.697381
   },
   "margin": {
-    "balance": 4245.2653,
-    "change": 48.79283000000032,
-    "changePct": 1.1627105944055038
+    "balance": 4219.64389,
+    "change": -25.62140999999974,
+    "changePct": -0.603529065662863
   },
   "indices": [
     {
       "name": "S&P 500",
       "code": "SPX",
-      "close": 7133.65,
-      "pointChange": 159.5699999999997,
-      "change": 2.2880437276314542,
+      "close": 7216.79,
+      "pointChange": 20.1899999999996,
+      "change": 0.28054914820887084,
       "note": "美國大盤風險偏好"
     },
     {
       "name": "NASDAQ",
       "code": "IXIC",
-      "close": 24165.781,
-      "pointChange": 717.280999999999,
-      "change": 3.0589632599100116,
+      "close": 24437.139,
+      "pointChange": 16.958999999998923,
+      "change": 0.06944666255530846,
       "note": "科技與 AI 風險偏好"
     },
     {
       "name": "Dow Jones",
       "code": "DJI",
-      "close": 48553.19,
-      "pointChange": 636.7700000000041,
-      "change": 1.3289181453873309,
+      "close": 49303.91,
+      "pointChange": 330.1200000000026,
+      "change": 0.6740748469742746,
       "note": "大型價值與景氣股"
     },
     {
       "name": "SOX 費半",
       "code": "SOX",
-      "close": 9956.42,
-      "pointChange": 586.4899999999998,
-      "change": 6.2592783510655865,
+      "close": 9863.467,
+      "pointChange": -316.5630000000001,
+      "change": -3.1096470246158416,
       "note": "台灣半導體供應鏈前導"
     }
   ],
-  "fetchedAt": "2026-12-18T01:40:53.661Z",
+  "fetchedAt": "2026-12-18T15:09:40.845Z",
   "sources": {
     "institutions": {
       "dataDate": "2026/12/18",
-      "fetchedAt": "2026-12-18T01:40:53.194Z"
+      "fetchedAt": "2026-12-18T15:09:40.714Z"
     },
     "margin": {
-      "dataDate": "2026/12/17",
-      "fetchedAt": "2026-12-17T15:14:36.079Z"
+      "dataDate": "2026/12/18",
+      "fetchedAt": "2026-12-18T15:09:40.780Z"
     },
     "us": {
-      "dataDate": "2026/12/17",
-      "fetchedAt": "2026-12-17T15:14:36.245Z"
+      "dataDate": "2026/12/18",
+      "fetchedAt": "2026-12-18T15:09:40.845Z"
     },
     "market": {
-      "dataDate": "2026/12/17",
-      "fetchedAt": "2026-12-17T15:14:35.269Z"
+      "dataDate": "2026/12/18",
+      "fetchedAt": "2026-12-18T15:09:39.973Z"
     }
   }
 }
