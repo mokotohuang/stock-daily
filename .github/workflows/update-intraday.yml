@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -22,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: 下載網站內容
         uses: actions/checkout@v5
@@ -66,11 +67,54 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: 上傳網站檔案
+        id: upload
         uses: actions/upload-pages-artifact@v4
         with:
           path: "."
 
+
+      - name: 等待網站檔案可供發佈
+        uses: actions/github-script@v7
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        with:
+          script: |
+            const expectedId = process.env.PAGES_ARTIFACT_ID;
+            if (!expectedId) {
+              core.setFailed("上傳步驟未回傳網站檔案 ID");
+              return;
+            }
+            for (let attempt = 1; attempt <= 6; attempt++) {
+              try {
+                const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                  ...context.repo,
+                  run_id: context.runId,
+                  name: "github-pages",
+                  per_page: 100
+                });
+                if (data.artifacts.some(artifact =>
+                  String(artifact.id) === expectedId &&
+                  artifact.name === "github-pages" && !artifact.expired
+                )) {
+                  core.info("網站檔案已可供發佈");
+                  return;
+                }
+              } catch (error) {
+                core.warning(`第 ${attempt} 次確認網站檔案失敗：${error.message}`);
+              }
+              if (attempt < 6) {
+                await new Promise(resolve => setTimeout(resolve, attempt * 5000));
+              }
+            }
+            core.setFailed("等待網站檔案逾時，停止發佈；保留目前網站");
+
       - name: 發佈網站
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
 
+
+      - name: 重試發佈網站
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        id: deployment_retry
+        uses: actions/deploy-pages@v4
