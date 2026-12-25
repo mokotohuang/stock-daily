@@ -2,11 +2,11 @@
   "symbol": "^TWII",
   "name": "臺灣加權指數",
   "price": 38040.02,
-  "previousClose": 39520.7,
-  "change": -1480.6800000000003,
-  "changePct": -3.7465935573003524,
+  "previousClose": 37271.1,
+  "change": 768.9199999999983,
+  "changePct": 2.0630461671375366,
   "quoteTime": "2026-12-24T05:33:25.000Z",
-  "fetchedAt": "2026-12-24T12:14:11.354Z",
+  "fetchedAt": "2026-12-25T07:19:31.711Z",
   "points": [
     {
       "time": 1798074000,
